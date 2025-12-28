@@ -11,8 +11,7 @@ export default function AboutSection() {
             {/* Main featured card */}
             <div className="flex gap-4">
                 <Card title="About me">
-                    I am a highly motivated tech enthusiast who recently graduated from college with my bachelors
-                    in Computer Science. I have a strong interest and background in all things related to development,
+                    I am a highly motivated tech enthusiast with a bachelors in Computer Science. I have a strong interest and background in all things related to development,
                     data analytics, IT, and more! I am always looking for new technologies to learn, and I am always
                     trying to grow. I look forward to hearing from you!
                 </Card>
